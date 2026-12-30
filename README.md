@@ -102,7 +102,7 @@ The chatbot distinguishes rate limits, rejected origins, missing configuration, 
 
 ### Prerequisites
 
-- Node.js 20 (see `.nvmrc`)
+- Node.js 24 (see `.nvmrc`)
 - npm
 
 ```bash
