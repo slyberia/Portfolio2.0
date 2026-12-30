@@ -25,13 +25,7 @@ import { MOH_SUPERVISOR_DASHBOARD_HTML } from '../data/mohSupervisorDashboard';
 import type { Visibility } from '../types';
 
 type MainTab =
-  | 'landing'
-  | 'hps-geospatial'
-  | 'process'
-  | 'luxe-lofts'
-  | 'northern-grind'
-  | 'moh'
-  | 'guynode';
+  'landing' | 'hps-geospatial' | 'process' | 'luxe-lofts' | 'northern-grind' | 'moh' | 'guynode';
 
 // `?tab=automation` is an alias for the umbrella governance tab so existing
 // links and the original deep-dive brief keep resolving after the Option C

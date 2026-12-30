@@ -300,7 +300,7 @@ const ChatWidget: React.FC<ChatWidgetProps> = ({ onNavigate, onAction, onShowToa
         newArr[newArr.length - 1] = { role: 'model', text: cleanedText };
         return newArr;
       });
-    } catch (e) {
+    } catch {
       setMessages((prev) => [
         ...prev,
         {

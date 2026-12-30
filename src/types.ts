@@ -78,11 +78,7 @@ export type EvidencePriority = 'high' | 'medium' | 'low';
 export type EvidenceConfidence = 'high' | 'medium' | 'low' | 'needs-review';
 
 export type MetadataStatus =
-  | 'explicit'
-  | 'registry-derived'
-  | 'heuristic-fallback'
-  | 'needs-tagging'
-  | 'unmapped';
+  'explicit' | 'registry-derived' | 'heuristic-fallback' | 'needs-tagging' | 'unmapped';
 
 export interface CaseStudyRigor {
   statement: string;

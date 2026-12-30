@@ -1,8 +1,5 @@
 export type HpsEvidenceStatus =
-  | 'Completed'
-  | 'Partial'
-  | 'Implemented · deployment unverified'
-  | 'Ongoing';
+  'Completed' | 'Partial' | 'Implemented · deployment unverified' | 'Ongoing';
 
 export type HpsArchitectureLayer = {
   title: string;
